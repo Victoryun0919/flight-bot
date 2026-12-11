@@ -108,6 +108,10 @@
       {
         "date": "2026-12-10",
         "price": 58800
+      },
+      {
+        "date": "2026-12-11",
+        "price": 58800
       }
     ],
     "ICN->요나고시": [
@@ -238,6 +242,10 @@
       {
         "date": "2026-12-10",
         "price": 222124
+      },
+      {
+        "date": "2026-12-11",
+        "price": 222557
       }
     ],
     "CJJ->상하이": [
@@ -316,6 +324,10 @@
       {
         "date": "2026-12-09",
         "price": 239004
+      },
+      {
+        "date": "2026-12-11",
+        "price": 219758
       }
     ],
     "ICN->코타키나바루": [
@@ -440,6 +452,10 @@
       {
         "date": "2026-12-10",
         "price": 243773
+      },
+      {
+        "date": "2026-12-11",
+        "price": 244143
       }
     ],
     "ICN->싱가포르": [
@@ -497,6 +513,10 @@
       },
       {
         "date": "2026-12-10",
+        "price": 331825
+      },
+      {
+        "date": "2026-12-11",
         "price": 331825
       }
     ],
@@ -808,6 +828,10 @@
       {
         "date": "2026-12-10",
         "price": 592877
+      },
+      {
+        "date": "2026-12-11",
+        "price": 588900
       }
     ],
     "ICN->콜롬보": [
@@ -1152,6 +1176,10 @@
       {
         "date": "2026-12-10",
         "price": 272047
+      },
+      {
+        "date": "2026-12-11",
+        "price": 272164
       }
     ],
     "ICN->타이베이": [
@@ -1226,6 +1254,10 @@
       {
         "date": "2026-12-10",
         "price": 204504
+      },
+      {
+        "date": "2026-12-11",
+        "price": 215309
       }
     ],
     "ICN->다낭": [
@@ -1340,6 +1372,10 @@
       {
         "date": "2026-12-10",
         "price": 273126
+      },
+      {
+        "date": "2026-12-11",
+        "price": 273559
       }
     ],
     "ICN->시드니": [
@@ -1442,6 +1478,10 @@
       {
         "date": "2026-12-10",
         "price": 592830
+      },
+      {
+        "date": "2026-12-11",
+        "price": 588145
       }
     ],
     "ICN->자카르타": [
@@ -1536,6 +1576,10 @@
       {
         "date": "2026-12-10",
         "price": 361802
+      },
+      {
+        "date": "2026-12-11",
+        "price": 361802
       }
     ],
     "ICN->괌": [
@@ -1594,6 +1638,10 @@
       {
         "date": "2026-12-10",
         "price": 257294
+      },
+      {
+        "date": "2026-12-11",
+        "price": 257724
       }
     ],
     "ICN->덴파사르": [
@@ -1656,6 +1704,10 @@
       {
         "date": "2026-12-10",
         "price": 426155
+      },
+      {
+        "date": "2026-12-11",
+        "price": 431856
       }
     ],
     "ICN->두바이": [
@@ -1742,6 +1794,10 @@
       {
         "date": "2026-12-10",
         "price": 372100
+      },
+      {
+        "date": "2026-12-11",
+        "price": 372700
       }
     ],
     "ICN->뉴델리": [
@@ -1944,6 +2000,10 @@
       {
         "date": "2026-12-10",
         "price": 688410
+      },
+      {
+        "date": "2026-12-11",
+        "price": 666230
       }
     ],
     "ICN->베이징": [
@@ -1954,13 +2014,17 @@
       {
         "date": "2026-12-10",
         "price": 275700
+      },
+      {
+        "date": "2026-12-11",
+        "price": 275700
       }
     ]
   },
-  "kakao_consecutive_failures": 73,
+  "kakao_consecutive_failures": 74,
   "api_usage": {
     "month": "2026-12",
-    "count": 64
+    "count": 71
   },
   "exposure_log": {
     "ICN->시드니": [
@@ -1987,6 +2051,10 @@
       {
         "date": "2026-12-10",
         "price": 592830
+      },
+      {
+        "date": "2026-12-11",
+        "price": 588145
       }
     ],
     "ICN->브리즈번": [
@@ -2013,6 +2081,10 @@
       {
         "date": "2026-12-10",
         "price": 592877
+      },
+      {
+        "date": "2026-12-11",
+        "price": 588900
       }
     ],
     "ICN->다낭": [
@@ -2097,6 +2169,10 @@
       {
         "date": "2026-12-10",
         "price": 361802
+      },
+      {
+        "date": "2026-12-11",
+        "price": 361802
       }
     ],
     "ICN->싱가포르": [
@@ -2110,6 +2186,10 @@
       },
       {
         "date": "2026-12-10",
+        "price": 331825
+      },
+      {
+        "date": "2026-12-11",
         "price": 331825
       }
     ],
@@ -2147,6 +2227,10 @@
       {
         "date": "2026-12-10",
         "price": 372100
+      },
+      {
+        "date": "2026-12-11",
+        "price": 372700
       }
     ],
     "ICN->괌": [
@@ -2173,6 +2257,10 @@
       {
         "date": "2026-12-10",
         "price": 257294
+      },
+      {
+        "date": "2026-12-11",
+        "price": 257724
       }
     ],
     "ICN->시티 오브 마닐라": [
@@ -2187,6 +2275,10 @@
       {
         "date": "2026-12-10",
         "price": 222124
+      },
+      {
+        "date": "2026-12-11",
+        "price": 222557
       }
     ],
     "ICN->세부 시티": [
@@ -2205,6 +2297,10 @@
       {
         "date": "2026-12-10",
         "price": 243773
+      },
+      {
+        "date": "2026-12-11",
+        "price": 244143
       }
     ],
     "ICN->코타키나바루": [
@@ -2239,6 +2335,16 @@
       {
         "date": "2026-12-10",
         "price": 688410
+      },
+      {
+        "date": "2026-12-11",
+        "price": 666230
+      }
+    ],
+    "CJJ->상하이": [
+      {
+        "date": "2026-12-11",
+        "price": 219758
       }
     ]
   },
@@ -2257,30 +2363,10 @@
       "duration": 0,
       "stops": 1,
       "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTA2LTA3agcIARIDSUNOcg0IAhIJL20vMDJuYmgxGiQSCjIwMjctMDYtMTdqDQgCEgkvbS8wMm5iaDFyBwgBEgNJQ05AAUgBUgNLUldg4NwqeoABQ2pSSVVVSllUM2RXV2psdmVHdEJRM1ZSVFVGQ1J5MHRMUzB0TFMwdExYQnFZbTUxTWtGQlFVRkJSM05oV0dKWlNHTkNWbEZCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRFNUdnc0lxNEVhRUFBYUEwdFNWemc0Y0kvOEFRPT0&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 1.015,
-      "value_grade": "",
-      "alt_dates": [],
-      "last_confirmed_at": "2026-12-10T17:21:04.374814+09:00",
-      "is_carryover": false
-    },
-    {
-      "origin": "ICN",
-      "destination": "/m/0hn4h",
-      "destination_name": "호찌민시",
-      "destination_country": "베트남",
-      "depart_date": "2027-05-18",
-      "return_date": "2027-06-01",
-      "price": 283541,
-      "average_price": 385700,
-      "discount_percentage": 26,
-      "airline": "비엣젯항공",
-      "duration": 0,
-      "stops": 0,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTA1LTE4agcIARIDSUNOcgwIAhIIL20vMGhuNGgaIxIKMjAyNy0wNi0wMWoMCAISCC9tLzBobjRocgcIARIDSUNOQAFIAVIDS1JXYODcKnqAAUNqUklZWFZEV1hKeVJXRk9RelJCUWpSaGVFRkNSeTB0TFMwdExTMHRMWEJxZW1JeU0wRkJRVUZCUjNOWk1ISjNTelp6V0hGQkVoTkVaV0ZzUTI5dWMzUnlZV2x1ZEhNd0xUSTJHZ3NJbGFjUkVBQWFBMHRTVnpnNGNJNm9BUT09&curr=KRW&hl=ko&gl=KR&gsas=1",
       "value_ratio": 0.0,
       "value_grade": "",
       "alt_dates": [],
-      "last_confirmed_at": "2026-12-09T13:02:09.967657+09:00",
+      "last_confirmed_at": "2026-12-10T17:21:04.374814+09:00",
       "is_carryover": true
     },
     {
@@ -2297,50 +2383,10 @@
       "duration": 0,
       "stops": 0,
       "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTAzLTAyagcIARIDSUNOcgwIAhIIL20vMDM0dGwaIxIKMjAyNy0wMy0wNmoMCAISCC9tLzAzNHRscgcIARIDSUNOQAFIAVIDS1JXYICmHXqAAUNqUklPQzFOWWt4WVoyOUZlRmxCUTBaWk4wRkNSeTB0TFMwdExTMHRMWEJxWW1Odk5FRkJRVUZCUjNOaFdHSmpSakJPZERKQkVoTkVaV0ZzUTI5dWMzUnlZV2x1ZEhNd0xUSTBHZ3NJanRvUEVBQWFBMHRTVnpnNGNKeVlBUT09&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.735,
+      "value_ratio": 0.0,
       "value_grade": "",
       "alt_dates": [],
       "last_confirmed_at": "2026-12-10T17:21:04.374814+09:00",
-      "is_carryover": false
-    },
-    {
-      "origin": "ICN",
-      "destination": "/m/0dlv0",
-      "destination_name": "뉴델리",
-      "destination_country": "인도",
-      "depart_date": "2027-05-06",
-      "return_date": "2027-05-13",
-      "price": 565778,
-      "average_price": 824700,
-      "discount_percentage": 31,
-      "airline": "비엣젯항공",
-      "duration": 0,
-      "stops": 1,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTA1LTA2agcIARIDSUNOcgwIAhIIL20vMGRsdjAaIxIKMjAyNy0wNS0xM2oMCAISCC9tLzBkbHYwcgcIARIDSUNOQAFIAVIDS1JXYODcKnqAAUNqUklZWFZEV1hKeVJXRk9RelJCUWpSaGVFRkNSeTB0TFMwdExTMHRMWEJxZW1JeU0wRkJRVUZCUjNOWk1ISjNTelp6V0hGQkVoTkVaV0ZzUTI5dWMzUnlZV2x1ZEhNd0xUSXhHZ3NJa3NRaUVBQWFBMHRTVnpnNGNMalBBZz09&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.0,
-      "value_grade": "",
-      "alt_dates": [],
-      "last_confirmed_at": "2026-12-09T13:02:09.967657+09:00",
-      "is_carryover": true
-    },
-    {
-      "origin": "ICN",
-      "destination": "/m/035bjw",
-      "destination_name": "바탐 섬",
-      "destination_country": "인도네시아",
-      "depart_date": "2027-03-06",
-      "return_date": "2027-03-14",
-      "price": 401600,
-      "average_price": 571754,
-      "discount_percentage": 30,
-      "airline": "제주항공",
-      "duration": 0,
-      "stops": 0,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTAzLTA2agcIARIDSUNOcg0IAhIJL20vMDM1Ymp3GiQSCjIwMjctMDMtMTRqDQgCEgkvbS8wMzViandyBwgBEgNJQ05AAUgBUgNLUldggKYdeoABQ2pSSVNWTmxVMGcxWDFSZk5FMUJRblpJTUVGQ1J5MHRMUzB0TFMxMmRHaDROUzF1TVVGQlFVRkJSM05aTUhKdlMwczJOelJCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRFMEdnc0l3TUVZRUFBYUEwdFNWemc0Y0kzdUFRPT0&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.0,
-      "value_grade": "",
-      "alt_dates": [],
-      "last_confirmed_at": "2026-12-09T13:02:09.967657+09:00",
       "is_carryover": true
     },
     {
@@ -2357,110 +2403,10 @@
       "duration": 0,
       "stops": 1,
       "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTA3LTAyagcIARIDSUNOcg0IAhIJL20vMGNoZ3ptGiQSCjIwMjctMDctMTZqDQgCEgkvbS8wY2hnem1yBwgBEgNJQ05AAUgBUgNLUldg4NwqeoABQ2pSSVVVSllUM2RXV2psdmVHdEJRM1ZSVFVGQ1J5MHRMUzB0TFMwdExYQnFZbTUxTWtGQlFVRkJSM05oV0dKWlNHTkNWbEZCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRFekdnc0ltb0lxRUFBYUEwdFNWemc0Y0tPWEF3PT0&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.861,
+      "value_ratio": 0.0,
       "value_grade": "",
       "alt_dates": [],
       "last_confirmed_at": "2026-12-10T17:21:04.374814+09:00",
-      "is_carryover": false
-    },
-    {
-      "origin": "ICN",
-      "destination": "/m/0195pd",
-      "destination_name": "시티 오브 마닐라",
-      "destination_country": "필리핀",
-      "depart_date": "2027-05-07",
-      "return_date": "2027-05-14",
-      "price": 265745,
-      "average_price": 424900,
-      "discount_percentage": 37,
-      "airline": "세부퍼시픽",
-      "duration": 0,
-      "stops": 0,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTA1LTA3agcIARIDSUNOcg0IAhIJL20vMDE5NXBkGiQSCjIwMjctMDUtMTRqDQgCEgkvbS8wMTk1cGRyBwgBEgNJQ05AAUgBUgNLUldggLUYeoABQ2pSSWIwbDFSVXMwZW5KR00zZEJRelJRWmtGQ1J5MHRMUzB0TFMwdExTMXZhMlI1TTBGQlFVRkJSM05aTUhKdlQwSnphekpCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRFd0dnc0lrWndRRUFBYUEwdFNWemc0Y01lZEFRPT0&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.0,
-      "value_grade": "",
-      "alt_dates": [],
-      "last_confirmed_at": "2026-12-09T13:02:09.967657+09:00",
-      "is_carryover": true
-    },
-    {
-      "origin": "ICN",
-      "destination": "/m/0fnff",
-      "destination_name": "하노이",
-      "destination_country": "베트남",
-      "depart_date": "2027-05-05",
-      "return_date": "2027-05-10",
-      "price": 270595,
-      "average_price": 393100,
-      "discount_percentage": 31,
-      "airline": "비엣젯항공",
-      "duration": 0,
-      "stops": 0,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTA1LTA1agcIARIDSUNOcgwIAhIIL20vMGZuZmYaIxIKMjAyNy0wNS0xMGoMCAISCC9tLzBmbmZmcgcIARIDSUNOQAFIAVIDS1JXYIC1GHqAAUNqUkliMGwxUlVzMGVuSkdNM2RCUXpSUVprRkNSeTB0TFMwdExTMHRMUzF2YTJSNU0wRkJRVUZCUjNOWk1ISnZUMEp6YXpKQkVoTkVaV0ZzUTI5dWMzUnlZV2x1ZEhNd0xURTJHZ3NJZzhJUUVBQWFBMHRTVnpnNGNMZWdBUT09&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.0,
-      "value_grade": "",
-      "alt_dates": [],
-      "last_confirmed_at": "2026-12-09T13:02:09.967657+09:00",
-      "is_carryover": true
-    },
-    {
-      "origin": "ICN",
-      "destination": "/m/07dfk",
-      "destination_name": "도쿄도",
-      "destination_country": "일본",
-      "depart_date": "2027-01-13",
-      "return_date": "2027-01-24",
-      "price": 216800,
-      "average_price": 393813,
-      "discount_percentage": 45,
-      "airline": "에티오피아항공",
-      "duration": 0,
-      "stops": 0,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTAxLTEzagcIARIDSUNOcgwIAhIIL20vMDdkZmsaIxIKMjAyNy0wMS0yNGoMCAISCC9tLzA3ZGZrcgcIARIDSUNOQAFIAVIDS1JXYICmHXp8Q2pSSVNWTmxVMGcxWDFSZk5FMUJRblpJTUVGQ1J5MHRMUzB0TFMxMmRHaDROUzF1TVVGQlFVRkJSM05aTUhKdlMwczJOelJCRWhKRVpXRnNRMjl1YzNSeVlXbHVkSE13TFRnYUN3amduUTBRQUJvRFMxSlhPRGh3eFlBQg&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.0,
-      "value_grade": "",
-      "alt_dates": [],
-      "last_confirmed_at": "2026-12-09T13:02:09.967657+09:00",
-      "is_carryover": true
-    },
-    {
-      "origin": "ICN",
-      "destination": "/m/044cjv",
-      "destination_name": "Nha Trang",
-      "destination_country": "베트남",
-      "depart_date": "2027-03-02",
-      "return_date": "2027-03-10",
-      "price": 271810,
-      "average_price": 409187,
-      "discount_percentage": 34,
-      "airline": "Unknown",
-      "duration": 0,
-      "stops": 0,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTAzLTAyagcIARIDSUNOcg0IAhIJL20vMDQ0Y2p2GiQSCjIwMjctMDMtMTBqDQgCEgkvbS8wNDRjanZyBwgBEgNJQ05AAUgBUgNLUldggKYdeoABQ2pSSVNWTmxVMGcxWDFSZk5FMUJRblpJTUVGQ1J5MHRMUzB0TFMxMmRHaDROUzF1TVVGQlFVRkJSM05aTUhKdlMwczJOelJCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRFeEdnc0l3c3NRRUFBYUEwdFNWemc0Y0pPaEFRPT0&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.0,
-      "value_grade": "",
-      "alt_dates": [],
-      "last_confirmed_at": "2026-12-09T13:02:09.967657+09:00",
-      "is_carryover": true
-    },
-    {
-      "origin": "ICN",
-      "destination": "/m/026yqf",
-      "destination_name": "다낭",
-      "destination_country": "베트남",
-      "depart_date": "2027-03-09",
-      "return_date": "2027-03-17",
-      "price": 261742,
-      "average_price": 326160,
-      "discount_percentage": 20,
-      "airline": "Unknown",
-      "duration": 0,
-      "stops": 0,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTAzLTA5agcIARIDSUNOcg0IAhIJL20vMDI2eXFmGiQSCjIwMjctMDMtMTdqDQgCEgkvbS8wMjZ5cWZyBwgBEgNJQ05AAUgBUgNLUldggKYdeoABQ2pSSVNWTmxVMGcxWDFSZk5FMUJRblpJTUVGQ1J5MHRMUzB0TFMxMmRHaDROUzF1TVVGQlFVRkJSM05aTUhKdlMwczJOelJCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRFM0dnc0k3dndQRUFBYUEwdFNWemc0Y0plYkFRPT0&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.0,
-      "value_grade": "",
-      "alt_dates": [],
-      "last_confirmed_at": "2026-12-09T13:02:09.967657+09:00",
       "is_carryover": true
     },
     {
@@ -2471,57 +2417,17 @@
       "depart_date": "2026-12-21",
       "return_date": "2026-12-23",
       "price": 58800,
-      "average_price": 87600,
+      "average_price": 88200,
       "discount_percentage": 33,
       "airline": "에어서울",
       "duration": 0,
       "stops": 0,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI2LTEyLTIxagcIARIDR01Qcg0IAhIJL20vMDNtOXN2GiQSCjIwMjYtMTItMjNqDQgCEgkvbS8wM205c3ZyBwgBEgNHTVBAAUgBUgNLUldgwIsRenxDalJJVVVwNlIyZGFiekZFTkRCQlEySmhRMmRDUnkwdExTMHRMUzB0TFMxd1ptNWxNa0ZCUVVGQlIzTmhXR0puUVZoU2RuZEJFaEpFWldGc1EyOXVjM1J5WVdsdWRITXdMVE1hQ3dpd3l3TVFBQm9EUzFKWE9EaHc1U0k9&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI2LTEyLTIxagcIARIDR01Qcg0IAhIJL20vMDNtOXN2GiQSCjIwMjYtMTItMjNqDQgCEgkvbS8wM205c3ZyBwgBEgNHTVBAAUgBUgNLUldgwIsRenxDalJJY2xsNGJHeHFlSGxJV2poQlEyaFdhSGRDUnkwdExTMHRMUzB0TFhCbWRYWXlNa0ZCUVVGQlIzTmllRVUwUVVKcUxXTkJFaEpFWldGc1EyOXVjM1J5WVdsdWRITXdMVE1hQ3dpd3l3TVFBQm9EUzFKWE9EaHcxQ0k9&curr=KRW&hl=ko&gl=KR&gsas=1",
       "value_ratio": 1.307,
       "value_grade": "",
       "alt_dates": [],
-      "last_confirmed_at": "2026-12-10T17:21:04.374814+09:00",
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
       "is_carryover": false
-    },
-    {
-      "origin": "GMP",
-      "destination": "/m/01914",
-      "destination_name": "베이징",
-      "destination_country": "중국",
-      "depart_date": "2026-12-15",
-      "return_date": "2026-12-21",
-      "price": 261500,
-      "average_price": 331400,
-      "discount_percentage": 21,
-      "airline": "제주항공",
-      "duration": 0,
-      "stops": 1,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI2LTEyLTE1agcIARIDR01QcgwIAhIIL20vMDE5MTQaIxIKMjAyNi0xMi0yMWoMCAISCC9tLzAxOTE0cgcIARIDR01QQAFIAVIDS1JXYMCLEXp8Q2pSSWFUUlZWblZSZEdKeFNXdEJRMmRIU2tGQ1J5MHRMUzB0TFMwdExTMXZlV3hzTjBGQlFVRkJSM05aTUhKelFtRlVZVEJCRWhKRVpXRnNRMjl1YzNSeVlXbHVkSE13TFRRYUN3ajgrZzhRQUJvRFMxSlhPRGh3aFpzQg&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.0,
-      "value_grade": "",
-      "alt_dates": [],
-      "last_confirmed_at": "2026-12-09T13:02:09.967657+09:00",
-      "is_carryover": true
-    },
-    {
-      "origin": "ICN",
-      "destination": "/m/07dfk",
-      "destination_name": "도쿄도",
-      "destination_country": "일본",
-      "depart_date": "2027-03-01",
-      "return_date": "2027-03-10",
-      "price": 255493,
-      "average_price": 412100,
-      "discount_percentage": 38,
-      "airline": "Unknown",
-      "duration": 0,
-      "stops": 0,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTAzLTAxagcIARIDSUNOcgwIAhIIL20vMDdkZmsaIxIKMjAyNy0wMy0xMGoMCAISCC9tLzA3ZGZrcgcIARIDSUNOQAFIAVIDS1JXYIC1GHp8Q2pSSWIwbDFSVXMwZW5KR00zZEJRelJRWmtGQ1J5MHRMUzB0TFMwdExTMXZhMlI1TTBGQlFVRkJSM05aTUhKdlQwSnphekpCRWhKRVpXRnNRMjl1YzNSeVlXbHVkSE13TFRrYUN3aUZ6QThRQUJvRFMxSlhPRGh3dlpjQg&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.0,
-      "value_grade": "",
-      "alt_dates": [],
-      "last_confirmed_at": "2026-12-09T13:02:09.967657+09:00",
-      "is_carryover": true
     },
     {
       "origin": "ICN",
@@ -2537,11 +2443,11 @@
       "duration": 0,
       "stops": 0,
       "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTA0LTIxagcIARIDSUNOcgwIAhIIL20vMGZ0a3gaIxIKMjAyNy0wNC0yOGoMCAISCC9tLzBmdGt4cgcIARIDSUNOQAFIAVIDS1JXYIC1GHp8Q2pSSVMwWTRabmRwTWpOVFlsRkJSVXRyVTJkQ1J5MHRMUzB0TFMwdGMyVmlhbWd5TWtGQlFVRkJSM05oV0dKalJrOWlYMlZCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRFM0dnc0kyTDBNRUFBYUEwdFNWemc0Y1A1NA&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 1.023,
+      "value_ratio": 0.0,
       "value_grade": "",
       "alt_dates": [],
       "last_confirmed_at": "2026-12-10T17:21:04.374814+09:00",
-      "is_carryover": false
+      "is_carryover": true
     },
     {
       "origin": "ICN",
@@ -2557,70 +2463,10 @@
       "duration": 0,
       "stops": 0,
       "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTA1LTE0agcIARIDSUNOcg0IAhIJL20vMDFwX2x5GiQSCjIwMjctMDUtMjZqDQgCEgkvbS8wMXBfbHlyBwgBEgNJQ05AAUgBUgNLUldg4NwqenxDalJJVVVKWVQzZFdXamx2ZUd0QlEzVlJUVUZDUnkwdExTMHRMUzB0TFhCcVltNTFNa0ZCUVVGQlIzTmhXR0paU0dOQ1ZsRkJFaEpFWldGc1EyOXVjM1J5WVdsdWRITXdMVE1hQ3dpOThBNFFBQm9EUzFKWE9EaHduSkFC&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.975,
+      "value_ratio": 0.0,
       "value_grade": "",
       "alt_dates": [],
       "last_confirmed_at": "2026-12-10T17:21:04.374814+09:00",
-      "is_carryover": false
-    },
-    {
-      "origin": "ICN",
-      "destination": "/m/06y57",
-      "destination_name": "시드니",
-      "destination_country": "오스트레일리아",
-      "depart_date": "2027-07-07",
-      "return_date": "2027-07-19",
-      "price": 591421,
-      "average_price": 1182288,
-      "discount_percentage": 50,
-      "airline": "젯스타",
-      "duration": 0,
-      "stops": 0,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTA3LTA3agcIARIDSUNOcgwIAhIIL20vMDZ5NTcaIxIKMjAyNy0wNy0xOWoMCAISCC9tLzA2eTU3cgcIARIDSUNOQAFIAVIDS1JXYODcKnp8Q2pSSVlYVkRXWEp5UldGT1F6UkJRalJoZUVGQ1J5MHRMUzB0TFMwdExYQnFlbUl5TTBGQlFVRkJSM05aTUhKM1N6WnpXSEZCRWhKRVpXRnNRMjl1YzNSeVlXbHVkSE13TFRZYUN3aTlqQ1FRQUJvRFMxSlhPRGh3MHQ0Qw&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.0,
-      "value_grade": "",
-      "alt_dates": [],
-      "last_confirmed_at": "2026-12-09T13:02:09.967657+09:00",
-      "is_carryover": true
-    },
-    {
-      "origin": "ICN",
-      "destination": "/m/01b8jj",
-      "destination_name": "브리즈번",
-      "destination_country": "오스트레일리아",
-      "depart_date": "2027-05-20",
-      "return_date": "2027-06-01",
-      "price": 591967,
-      "average_price": 1098641,
-      "discount_percentage": 46,
-      "airline": "젯스타",
-      "duration": 0,
-      "stops": 0,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTA1LTIwagcIARIDSUNOcg0IAhIJL20vMDFiOGpqGiQSCjIwMjctMDYtMDFqDQgCEgkvbS8wMWI4ampyBwgBEgNJQ05AAUgBUgNLUldg4NwqeoABQ2pSSVlYVkRXWEp5UldGT1F6UkJRalJoZUVGQ1J5MHRMUzB0TFMwdExYQnFlbUl5TTBGQlFVRkJSM05aTUhKM1N6WnpXSEZCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRFeEdnc0kzNUFrRUFBYUEwdFNWemc0Y1B6ZUFnPT0&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.0,
-      "value_grade": "",
-      "alt_dates": [],
-      "last_confirmed_at": "2026-12-09T13:02:09.967657+09:00",
-      "is_carryover": true
-    },
-    {
-      "origin": "ICN",
-      "destination": "/m/0195pd",
-      "destination_name": "시티 오브 마닐라",
-      "destination_country": "필리핀",
-      "depart_date": "2027-05-14",
-      "return_date": "2027-05-25",
-      "price": 221745,
-      "average_price": 404339,
-      "discount_percentage": 45,
-      "airline": "세부퍼시픽",
-      "duration": 0,
-      "stops": 0,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTA1LTE0agcIARIDSUNOcg0IAhIJL20vMDE5NXBkGiQSCjIwMjctMDUtMjVqDQgCEgkvbS8wMTk1cGRyBwgBEgNJQ05AAUgBUgNLUldg4NwqeoABQ2pSSVlYVkRXWEp5UldGT1F6UkJRalJoZUVGQ1J5MHRMUzB0TFMwdExYQnFlbUl5TTBGQlFVRkJSM05aTUhKM1N6WnpXSEZCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRFeUdnc0lzY1FORUFBYUEwdFNWemc0Y0x5REFRPT0&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.0,
-      "value_grade": "",
-      "alt_dates": [],
-      "last_confirmed_at": "2026-12-09T13:02:09.967657+09:00",
       "is_carryover": true
     },
     {
@@ -2630,78 +2476,18 @@
       "destination_country": "베트남",
       "depart_date": "2027-03-15",
       "return_date": "2027-03-23",
-      "price": 272047,
+      "price": 273164,
       "average_price": 434351,
       "discount_percentage": 37,
       "airline": "Unknown",
       "duration": 0,
       "stops": 0,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTAzLTE1agcIARIDSUNOcg0IAhIJL20vMDQ0Y2p2GiQSCjIwMjctMDMtMjNqDQgCEgkvbS8wNDRjanZyBwgBEgNJQ05AAUgBUgNLUldg4NwqeoABQ2pSSVVVSllUM2RXV2psdmVHdEJRM1ZSVFVGQ1J5MHRMUzB0TFMwdExYQnFZbTUxTWtGQlFVRkJSM05oV0dKWlNHTkNWbEZCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRFMUdnc0lyODBRRUFBYUEwdFNWemc0Y1BtZ0FRPT0&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 1.088,
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTAzLTE1agcIARIDSUNOcg0IAhIJL20vMDQ0Y2p2GiQSCjIwMjctMDMtMjNqDQgCEgkvbS8wNDRjanZyBwgBEgNJQ05AAUgBUgNLUldg4NwqeoABQ2pSSVV6ZENaalp2Y1VkQ1gyOUJSVVl6YTBGQ1J5MHRMUzB0TFhObGNuWXhNUzF1TWtGQlFVRkJSM05pZUVVNFIyY3djMjFCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRFMEdnc0lqTllRRUFBYUEwdFNWemc0Y0lDaEFRPT0&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "value_ratio": 1.093,
       "value_grade": "",
       "alt_dates": [],
-      "last_confirmed_at": "2026-12-10T17:21:04.374814+09:00",
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
       "is_carryover": false
-    },
-    {
-      "origin": "ICN",
-      "destination": "/m/044rv",
-      "destination_name": "자카르타",
-      "destination_country": "인도네시아",
-      "depart_date": "2027-06-23",
-      "return_date": "2027-07-04",
-      "price": 397187,
-      "average_price": 570139,
-      "discount_percentage": 30,
-      "airline": "스쿳항공",
-      "duration": 0,
-      "stops": 1,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTA2LTIzagcIARIDSUNOcgwIAhIIL20vMDQ0cnYaIxIKMjAyNy0wNy0wNGoMCAISCC9tLzA0NHJ2cgcIARIDSUNOQAFIAVIDS1JXYODcKnqAAUNqUklZWFZEV1hKeVJXRk9RelJCUWpSaGVFRkNSeTB0TFMwdExTMHRMWEJxZW1JeU0wRkJRVUZCUjNOWk1ISjNTelp6V0hGQkVoTkVaV0ZzUTI5dWMzUnlZV2x1ZEhNd0xUSXlHZ3NJZzU4WUVBQWFBMHRTVnpnNGNMN3JBUT09&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.0,
-      "value_grade": "",
-      "alt_dates": [],
-      "last_confirmed_at": "2026-12-09T13:02:09.967657+09:00",
-      "is_carryover": true
-    },
-    {
-      "origin": "ICN",
-      "destination": "/m/06t2t",
-      "destination_name": "싱가포르",
-      "destination_country": "싱가포르",
-      "depart_date": "2027-07-07",
-      "return_date": "2027-07-19",
-      "price": 324488,
-      "average_price": 451600,
-      "discount_percentage": 28,
-      "airline": "스쿳항공",
-      "duration": 0,
-      "stops": 0,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTA3LTA3agcIARIDSUNOcgwIAhIIL20vMDZ0MnQaIxIKMjAyNy0wNy0xOWoMCAISCC9tLzA2dDJ0cgcIARIDSUNOQAFIAVIDS1JXYODcKnqAAUNqUklZWFZEV1hKeVJXRk9RelJCUWpSaGVFRkNSeTB0TFMwdExTMHRMWEJxZW1JeU0wRkJRVUZCUjNOWk1ISjNTelp6V0hGQkVoTkVaV0ZzUTI5dWMzUnlZV2x1ZEhNd0xUSTBHZ3NJaU9jVEVBQWFBMHRTVnpnNGNMSEFBUT09&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.0,
-      "value_grade": "",
-      "alt_dates": [],
-      "last_confirmed_at": "2026-12-09T13:02:09.967657+09:00",
-      "is_carryover": true
-    },
-    {
-      "origin": "ICN",
-      "destination": "/m/01914",
-      "destination_name": "베이징",
-      "destination_country": "중국",
-      "depart_date": "2026-12-15",
-      "return_date": "2026-12-18",
-      "price": 275000,
-      "average_price": 351700,
-      "discount_percentage": 22,
-      "airline": "중국남방항공",
-      "duration": 0,
-      "stops": 1,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI2LTEyLTE1agcIARIDSUNOcgwIAhIIL20vMDE5MTQaIxIKMjAyNi0xMi0xOGoMCAISCC9tLzAxOTE0cgcIARIDSUNOQAFIAVIDS1JXYMCLEXp8Q2pSSVEzcHNZVzVJVG5oVU9HZEJRbkJSTW1kQ1J5MHRMUzB0TFhSaWRXY3hOQzF1TWtGQlFVRkJSM05aTUhOQlEzbFBMVFJCRWhKRVpXRnNRMjl1YzNSeVlXbHVkSE13TFRnYUN3aTQ1QkFRQUJvRFMxSlhPRGh3aGFNQg&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.0,
-      "value_grade": "",
-      "alt_dates": [],
-      "last_confirmed_at": "2026-12-09T13:02:09.967657+09:00",
-      "is_carryover": true
     },
     {
       "origin": "ICN",
@@ -2717,11 +2503,11 @@
       "duration": 0,
       "stops": 0,
       "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTA2LTI0agcIARIDSUNOcg0IAhIJL20vMDFiOGpqGiQSCjIwMjctMDctMDhqDQgCEgkvbS8wMWI4ampyBwgBEgNJQ05AAUgBUgNLUldg4NwqenxDalJJVVVKWVQzZFdXamx2ZUd0QlEzVlJUVUZDUnkwdExTMHRMUzB0TFhCcVltNTFNa0ZCUVVGQlIzTmhXR0paU0dOQ1ZsRkJFaEpFWldGc1EyOXVjM1J5WVdsdWRITXdMVFVhQ3dqdGx5UVFBQm9EUzFKWE9EaHc0TjRD&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.741,
+      "value_ratio": 0.0,
       "value_grade": "",
       "alt_dates": [],
       "last_confirmed_at": "2026-12-10T17:21:04.374814+09:00",
-      "is_carryover": false
+      "is_carryover": true
     },
     {
       "origin": "ICN",
@@ -2730,17 +2516,17 @@
       "destination_country": "필리핀",
       "depart_date": "2027-06-09",
       "return_date": "2027-06-20",
-      "price": 222124,
+      "price": 222557,
       "average_price": 405837,
       "discount_percentage": 45,
       "airline": "세부퍼시픽",
       "duration": 0,
       "stops": 0,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTA2LTA5agcIARIDSUNOcg0IAhIJL20vMDE5NXBkGiQSCjIwMjctMDYtMjBqDQgCEgkvbS8wMTk1cGRyBwgBEgNJQ05AAUgBUgNLUldg4NwqenxDalJJVVVKWVQzZFdXamx2ZUd0QlEzVlJUVUZDUnkwdExTMHRMUzB0TFhCcVltNTFNa0ZCUVVGQlIzTmhXR0paU0dOQ1ZsRkJFaEpFWldGc1EyOXVjM1J5WVdsdWRITXdMVGthQ3dpc3h3MFFBQm9EUzFKWE9EaHd0WU1C&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.888,
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTA2LTA5agcIARIDSUNOcg0IAhIJL20vMDE5NXBkGiQSCjIwMjctMDYtMjBqDQgCEgkvbS8wMTk1cGRyBwgBEgNJQ05AAUgBUgNLUldg4NwqenxDalJJVXpkQ1pqWnZjVWRDWDI5QlJVWXphMEZDUnkwdExTMHRMWE5sY25ZeE1TMXVNa0ZCUVVGQlIzTmllRVU0UjJjd2MyMUJFaEpFWldGc1EyOXVjM1J5WVdsdWRITXdMVGthQ3dqZHlnMFFBQm9EUzFKWE9EaHdsb01C&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "value_ratio": 0.89,
       "value_grade": "",
       "alt_dates": [],
-      "last_confirmed_at": "2026-12-10T17:21:04.374814+09:00",
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
       "is_carryover": false
     },
     {
@@ -2757,11 +2543,11 @@
       "duration": 0,
       "stops": 0,
       "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTA2LTI4agcIARIDSUNOcgwIAhIIL20vMDZ5NTcaIxIKMjAyNy0wNy0xMmoMCAISCC9tLzA2eTU3cgcIARIDSUNOQAFIAVIDS1JXYODcKnqAAUNqUklVVUpZVDNkV1dqbHZlR3RCUTNWUlRVRkNSeTB0TFMwdExTMHRMWEJxWW01MU1rRkJRVUZCUjNOaFdHSlpTR05DVmxGQkVoTkVaV0ZzUTI5dWMzUnlZV2x1ZEhNd0xURXlHZ3NJdnBja0VBQWFBMHRTVnpnNGNOM2VBZz09&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.741,
+      "value_ratio": 0.0,
       "value_grade": "",
       "alt_dates": [],
       "last_confirmed_at": "2026-12-10T17:21:04.374814+09:00",
-      "is_carryover": false
+      "is_carryover": true
     },
     {
       "origin": "ICN",
@@ -2776,11 +2562,11 @@
       "airline": "스쿳항공",
       "duration": 0,
       "stops": 1,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTA3LTE0agcIARIDSUNOcgwIAhIIL20vMDQ0cnYaIxIKMjAyNy0wNy0yNWoMCAISCC9tLzA0NHJ2cgcIARIDSUNOQAFIAVIDS1JXYODcKnqAAUNqUklVVUpZVDNkV1dqbHZlR3RCUTNWUlRVRkNSeTB0TFMwdExTMHRMWEJxWW01MU1rRkJRVUZCUjNOaFdHSlpTR05DVmxGQkVoTkVaV0ZzUTI5dWMzUnlZV2x1ZEhNd0xURTNHZ3NJeW9vV0VBQWFBMHRTVnpnNGNJYldBUT09&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTA3LTE0agcIARIDSUNOcgwIAhIIL20vMDQ0cnYaIxIKMjAyNy0wNy0yNWoMCAISCC9tLzA0NHJ2cgcIARIDSUNOQAFIAVIDS1JXYODcKnqAAUNqUklVemRDWmpadmNVZENYMjlCUlVZemEwRkNSeTB0TFMwdExYTmxjbll4TVMxdU1rRkJRVUZCUjNOaWVFVTRSMmN3YzIxQkVoTkVaV0ZzUTI5dWMzUnlZV2x1ZEhNd0xURTNHZ3NJeW9vV0VBQWFBMHRTVnpnNGNKN1ZBUT09&curr=KRW&hl=ko&gl=KR&gsas=1",
       "value_ratio": 0.861,
       "value_grade": "",
       "alt_dates": [],
-      "last_confirmed_at": "2026-12-10T17:21:04.374814+09:00",
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
       "is_carryover": false
     },
     {
@@ -2796,11 +2582,11 @@
       "airline": "스쿳항공",
       "duration": 0,
       "stops": 0,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTA3LTA3agcIARIDSUNOcgwIAhIIL20vMDZ0MnQaIxIKMjAyNy0wNy0xNGoMCAISCC9tLzA2dDJ0cgcIARIDSUNOQAFIAVIDS1JXYODcKnqAAUNqUklVVUpZVDNkV1dqbHZlR3RCUTNWUlRVRkNSeTB0TFMwdExTMHRMWEJxWW01MU1rRkJRVUZCUjNOaFdHSlpTR05DVmxGQkVoTkVaV0ZzUTI5dWMzUnlZV2x1ZEhNd0xUSTJHZ3NJc2FBVUVBQWFBMHRTVnpnNGNLakVBUT09&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTA3LTA3agcIARIDSUNOcgwIAhIIL20vMDZ0MnQaIxIKMjAyNy0wNy0xNGoMCAISCC9tLzA2dDJ0cgcIARIDSUNOQAFIAVIDS1JXYODcKnqAAUNqUklVemRDWmpadmNVZENYMjlCUlVZemEwRkNSeTB0TFMwdExYTmxjbll4TVMxdU1rRkJRVUZCUjNOaWVFVTRSMmN3YzIxQkVoTkVaV0ZzUTI5dWMzUnlZV2x1ZEhNd0xUSTFHZ3NJc2FBVUVBQWFBMHRTVnpnNGNNbkRBUT09&curr=KRW&hl=ko&gl=KR&gsas=1",
       "value_ratio": 0.79,
       "value_grade": "",
       "alt_dates": [],
-      "last_confirmed_at": "2026-12-10T17:21:04.374814+09:00",
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
       "is_carryover": false
     },
     {
@@ -2810,17 +2596,17 @@
       "destination_country": "베트남",
       "depart_date": "2027-03-13",
       "return_date": "2027-03-20",
-      "price": 273126,
+      "price": 273559,
       "average_price": 360403,
       "discount_percentage": 24,
       "airline": "에어서울",
       "duration": 0,
       "stops": 0,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTAzLTEzagcIARIDSUNOcg0IAhIJL20vMDI2eXFmGiQSCjIwMjctMDMtMjBqDQgCEgkvbS8wMjZ5cWZyBwgBEgNJQ05AAUgBUgNLUldg4NwqeoABQ2pSSVVVSllUM2RXV2psdmVHdEJRM1ZSVFVGQ1J5MHRMUzB0TFMwdExYQnFZbTUxTWtGQlFVRkJSM05oV0dKWlNHTkNWbEZCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRJNEdnc0k1dFVRRUFBYUEwdFNWemc0Y011aEFRPT0&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 1.093,
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTAzLTEzagcIARIDSUNOcg0IAhIJL20vMDI2eXFmGiQSCjIwMjctMDMtMjBqDQgCEgkvbS8wMjZ5cWZyBwgBEgNJQ05AAUgBUgNLUldg4NwqeoABQ2pSSVV6ZENaalp2Y1VkQ1gyOUJSVVl6YTBGQ1J5MHRMUzB0TFhObGNuWXhNUzF1TWtGQlFVRkJSM05pZUVVNFIyY3djMjFCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRJNEdnc0lsOWtRRUFBYUEwdFNWemc0Y0oyaEFRPT0&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "value_ratio": 1.094,
       "value_grade": "",
       "alt_dates": [],
-      "last_confirmed_at": "2026-12-10T17:21:04.374814+09:00",
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
       "is_carryover": false
     },
     {
@@ -2837,11 +2623,11 @@
       "duration": 0,
       "stops": 1,
       "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI2LTEyLTE2agcIARIDSUNOcgwIAhIIL20vMDE5MTQaIxIKMjAyNi0xMi0xOWoMCAISCC9tLzAxOTE0cgcIARIDSUNOQAFIAVIDS1JXYMCLEXp8Q2pSSVdDMTZSbWxaVmxaTU5sRkJRMlZHTUhkQ1J5MHRMUzB0TFMwdExYQm1kM0F5TmtGQlFVRkJSM05oV0dKalJ6aFZlRWxCRWhKRVpXRnNRMjl1YzNSeVlXbHVkSE13TFRRYUN3ajA2UkFRQUJvRFMxSlhPRGh3anFNQg&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 1.253,
+      "value_ratio": 0.0,
       "value_grade": "",
       "alt_dates": [],
       "last_confirmed_at": "2026-12-10T17:21:04.374814+09:00",
-      "is_carryover": false
+      "is_carryover": true
     },
     {
       "origin": "ICN",
@@ -2850,17 +2636,17 @@
       "destination_country": "베트남",
       "depart_date": "2027-03-08",
       "return_date": "2027-03-17",
-      "price": 272047,
+      "price": 272164,
       "average_price": 434351,
       "discount_percentage": 37,
       "airline": "Unknown",
       "duration": 0,
       "stops": 0,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTAzLTA4agcIARIDSUNOcg0IAhIJL20vMDQ0Y2p2GiQSCjIwMjctMDMtMTdqDQgCEgkvbS8wNDRjanZyBwgBEgNJQ05AAUgBUgNLUldggLUYeoABQ2pSSVMwWTRabmRwTWpOVFlsRkJSVXRyVTJkQ1J5MHRMUzB0TFMwdGMyVmlhbWd5TWtGQlFVRkJSM05oV0dKalJrOWlYMlZCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRFeUdnc0lyODBRRUFBYUEwdFNWemc0Y1BtZ0FRPT0&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 1.088,
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTAzLTA4agcIARIDSUNOcg0IAhIJL20vMDQ0Y2p2GiQSCjIwMjctMDMtMTdqDQgCEgkvbS8wNDRjanZyBwgBEgNJQ05AAUgBUgNLUldggLUYeoABQ2pSSVJGSldiV3BKY1dsVGRtTkJSREE0TUZGQ1J5MHRMUzB0TFMxdmVXZHVNaTF1TVVGQlFVRkJSM05pZUVVd1IyeENlbEZCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRFd0dnc0lwTTRRRUFBYUEwdFNWemc0Y0xTZ0FRPT0&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "value_ratio": 1.089,
       "value_grade": "",
       "alt_dates": [],
-      "last_confirmed_at": "2026-12-10T17:21:04.374814+09:00",
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
       "is_carryover": false
     },
     {
@@ -2870,17 +2656,17 @@
       "destination_country": "인도네시아",
       "depart_date": "2027-03-10",
       "return_date": "2027-03-18",
-      "price": 372100,
+      "price": 372700,
       "average_price": 536460,
       "discount_percentage": 31,
       "airline": "제주항공",
       "duration": 0,
       "stops": 0,
-      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTAzLTEwagcIARIDSUNOcg0IAhIJL20vMDM1Ymp3GiQSCjIwMjctMDMtMThqDQgCEgkvbS8wMzViandyBwgBEgNJQ05AAUgBUgNLUldggLUYeoABQ2pSSVMwWTRabmRwTWpOVFlsRkJSVXRyVTJkQ1J5MHRMUzB0TFMwdGMyVmlhbWd5TWtGQlFVRkJSM05oV0dKalJrOWlYMlZCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRFMEdnc0loTnNXRUFBYUEwdFNWemc0Y0pMY0FRPT0&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.886,
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTAzLTEwagcIARIDSUNOcg0IAhIJL20vMDM1Ymp3GiQSCjIwMjctMDMtMThqDQgCEgkvbS8wMzViandyBwgBEgNJQ05AAUgBUgNLUldggLUYeoABQ2pSSVJGSldiV3BKY1dsVGRtTkJSREE0TUZGQ1J5MHRMUzB0TFMxdmVXZHVNaTF1TVVGQlFVRkJSM05pZUVVd1IyeENlbEZCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRFekdnc0kzTjhXRUFBYUEwdFNWemc0Y05YYkFRPT0&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "value_ratio": 0.887,
       "value_grade": "",
       "alt_dates": [],
-      "last_confirmed_at": "2026-12-10T17:21:04.374814+09:00",
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
       "is_carryover": false
     },
     {
@@ -2897,10 +2683,250 @@
       "duration": 0,
       "stops": 0,
       "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTA1LTEwagcIARIDSUNOcg0IAhIJL20vMDE5NXBkGiQSCjIwMjctMDUtMTRqDQgCEgkvbS8wMTk1cGRyBwgBEgNJQ05AAUgBUgNLUldggLUYenxDalJJUzBZNFpuZHBNak5UWWxGQlJVdHJVMmRDUnkwdExTMHRMUzB0YzJWaWFtZ3lNa0ZCUVVGQlIzTmhXR0pqUms5aVgyVkJFaEpFWldGc1EyOXVjM1J5WVdsdWRITXdMVFlhQ3dpc3h3MFFBQm9EUzFKWE9EaHd0WU1C&curr=KRW&hl=ko&gl=KR&gsas=1",
-      "value_ratio": 0.888,
+      "value_ratio": 0.0,
       "value_grade": "",
       "alt_dates": [],
       "last_confirmed_at": "2026-12-10T17:21:04.374814+09:00",
+      "is_carryover": true
+    },
+    {
+      "origin": "ICN",
+      "destination": "/m/01p_ly",
+      "destination_name": "세부 시티",
+      "destination_country": "필리핀",
+      "depart_date": "2027-05-10",
+      "return_date": "2027-05-19",
+      "price": 275913,
+      "average_price": 530500,
+      "discount_percentage": 48,
+      "airline": "세부퍼시픽",
+      "duration": 0,
+      "stops": 1,
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTA1LTEwagcIARIDSUNOcg0IAhIJL20vMDFwX2x5GiQSCjIwMjctMDUtMTlqDQgCEgkvbS8wMXBfbHlyBwgBEgNJQ05AAUgBUgNLUldggLUYenxDalJJUkZKV2JXcEpjV2xUZG1OQlJEQTRNRkZDUnkwdExTMHRMUzF2ZVdkdU1pMXVNVUZCUVVGQlIzTmllRVV3UjJ4Q2VsRkJFaEpFWldGc1EyOXVjM1J5WVdsdWRITXdMVFlhQ3dqSjZ4QVFBQm9EUzFKWE9EaHd6NklC&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "value_ratio": 1.104,
+      "value_grade": "",
+      "alt_dates": [],
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
+      "is_carryover": false
+    },
+    {
+      "origin": "ICN",
+      "destination": "/m/0195pd",
+      "destination_name": "시티 오브 마닐라",
+      "destination_country": "필리핀",
+      "depart_date": "2027-05-10",
+      "return_date": "2027-05-19",
+      "price": 272373,
+      "average_price": 424900,
+      "discount_percentage": 36,
+      "airline": "세부퍼시픽",
+      "duration": 0,
+      "stops": 1,
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTA1LTEwagcIARIDSUNOcg0IAhIJL20vMDE5NXBkGiQSCjIwMjctMDUtMTlqDQgCEgkvbS8wMTk1cGRyBwgBEgNJQ05AAUgBUgNLUldggLUYeoABQ2pSSVJGSldiV3BKY1dsVGRtTkJSREE0TUZGQ1J5MHRMUzB0TFMxdmVXZHVNaTF1TVVGQlFVRkJSM05pZUVVd1IyeENlbEZCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRFeEdnc0k5YzhRRUFBYUEwdFNWemc0Y01TZ0FRPT0&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "value_ratio": 1.089,
+      "value_grade": "",
+      "alt_dates": [],
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
+      "is_carryover": false
+    },
+    {
+      "origin": "ICN",
+      "destination": "/m/0ftkx",
+      "destination_name": "타이베이",
+      "destination_country": "대만",
+      "depart_date": "2027-05-06",
+      "return_date": "2027-05-11",
+      "price": 215309,
+      "average_price": 302961,
+      "discount_percentage": 29,
+      "airline": "Unknown",
+      "duration": 0,
+      "stops": 0,
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTA1LTA2agcIARIDSUNOcgwIAhIIL20vMGZ0a3gaIxIKMjAyNy0wNS0xMWoMCAISCC9tLzBmdGt4cgcIARIDSUNOQAFIAVIDS1JXYIC1GHp8Q2pSSVJGSldiV3BKY1dsVGRtTkJSREE0TUZGQ1J5MHRMUzB0TFMxdmVXZHVNaTF1TVVGQlFVRkJSM05pZUVVd1IyeENlbEZCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRFMEdnc0lqWklORUFBYUEwdFNWemc0Y1BOKw&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "value_ratio": 1.077,
+      "value_grade": "",
+      "alt_dates": [],
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
+      "is_carryover": false
+    },
+    {
+      "origin": "ICN",
+      "destination": "/m/034tl",
+      "destination_name": "괌",
+      "destination_country": "괌",
+      "depart_date": "2027-02-01",
+      "return_date": "2027-02-12",
+      "price": 257724,
+      "average_price": 337900,
+      "discount_percentage": 24,
+      "airline": "Unknown",
+      "duration": 0,
+      "stops": 0,
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTAyLTAxagcIARIDSUNOcgwIAhIIL20vMDM0dGwaIxIKMjAyNy0wMi0xMmoMCAISCC9tLzAzNHRscgcIARIDSUNOQAFIAVIDS1JXYICmHXqAAUNqUklOVmh4YW1GeFYwdDRVMFZCUVRacmVHZENSeTB0TFMwdExTMHRMUzFzYlhCak5rRkJRVUZCUjNOaWVFVXdTMTlUWWkxQkVoTkVaV0ZzUTI5dWMzUnlZV2x1ZEhNd0xURTFHZ3NJdk4wUEVBQWFBMHRTVnpnNGNQT1hBUT09&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "value_ratio": 0.736,
+      "value_grade": "",
+      "alt_dates": [],
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
+      "is_carryover": false
+    },
+    {
+      "origin": "CJJ",
+      "destination": "/m/06wjf",
+      "destination_name": "상하이",
+      "destination_country": "중국",
+      "depart_date": "2027-01-01",
+      "return_date": "2027-01-07",
+      "price": 219758,
+      "average_price": 358404,
+      "discount_percentage": 39,
+      "airline": "스프링항공",
+      "duration": 0,
+      "stops": 0,
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTAxLTAxagcIARIDQ0pKcgwIAhIIL20vMDZ3amYaIxIKMjAyNy0wMS0wN2oMCAISCC9tLzA2d2pmcgcIARIDQ0pKQAFIAVIDS1JXYMCLEXp8Q2pSSVQwWkRSWEZ0TVcxMU5IZEJSRUZLVEZGQ1J5MHRMUzB0TFMwdGNHWmlZM0F5TUVGQlFVRkJSM05pZUVVMFFsbDZPV05CRWhKRVpXRnNRMjl1YzNSeVlXbHVkSE13TFRBYUN3anV0QTBRQUJvRFMxSlhPRGh3dzRFQg&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "value_ratio": 0.999,
+      "value_grade": "",
+      "alt_dates": [],
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
+      "is_carryover": false
+    },
+    {
+      "origin": "ICN",
+      "destination": "/m/034tl",
+      "destination_name": "괌",
+      "destination_country": "괌",
+      "depart_date": "2026-12-12",
+      "return_date": "2026-12-16",
+      "price": 276232,
+      "average_price": 411384,
+      "discount_percentage": 33,
+      "airline": "Unknown",
+      "duration": 0,
+      "stops": 0,
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI2LTEyLTEyagcIARIDSUNOcgwIAhIIL20vMDM0dGwaIxIKMjAyNi0xMi0xNmoMCAISCC9tLzAzNHRscgcIARIDSUNOQAFIAVIDS1JXYMCLEXp8Q2pSSWNHWkhOMWRUYm5VeFJVVkJSVkJ1ZWxGQ1J5MHRMUzB0TFhObFluVnVNeTF1TVVGQlFVRkJSM05pZUVVMFQzUjJWRk5CRWhKRVpXRnNRMjl1YzNSeVlXbHVkSE13TFRRYUN3aUk3aEFRQUJvRFMxSlhPRGh3NTZJQg&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "value_ratio": 0.789,
+      "value_grade": "",
+      "alt_dates": [],
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
+      "is_carryover": false
+    },
+    {
+      "origin": "ICN",
+      "destination": "/m/01914",
+      "destination_name": "베이징",
+      "destination_country": "중국",
+      "depart_date": "2026-12-17",
+      "return_date": "2026-12-22",
+      "price": 275700,
+      "average_price": 353400,
+      "discount_percentage": 22,
+      "airline": "중국남방항공",
+      "duration": 0,
+      "stops": 1,
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI2LTEyLTE3agcIARIDSUNOcgwIAhIIL20vMDE5MTQaIxIKMjAyNi0xMi0yMmoMCAISCC9tLzAxOTE0cgcIARIDSUNOQAFIAVIDS1JXYMCLEXp8Q2pSSWNHWkhOMWRUYm5VeFJVVkJSVkJ1ZWxGQ1J5MHRMUzB0TFhObFluVnVNeTF1TVVGQlFVRkJSM05pZUVVMFQzUjJWRk5CRWhKRVpXRnNRMjl1YzNSeVlXbHVkSE13TFRZYUN3ajA2UkFRQUJvRFMxSlhPRGh3djZJQg&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "value_ratio": 1.253,
+      "value_grade": "",
+      "alt_dates": [],
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
+      "is_carryover": false
+    },
+    {
+      "origin": "ICN",
+      "destination": "/m/06y57",
+      "destination_name": "시드니",
+      "destination_country": "오스트레일리아",
+      "depart_date": "2027-07-01",
+      "return_date": "2027-07-15",
+      "price": 588145,
+      "average_price": 1170496,
+      "discount_percentage": 50,
+      "airline": "젯스타",
+      "duration": 0,
+      "stops": 0,
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhojEgoyMDI3LTA3LTAxagcIARIDSUNOcgwIAhIIL20vMDZ5NTcaIxIKMjAyNy0wNy0xNWoMCAISCC9tLzA2eTU3cgcIARIDSUNOQAFIAVIDS1JXYODcKnp8Q2pSSVV6ZENaalp2Y1VkQ1gyOUJSVVl6YTBGQ1J5MHRMUzB0TFhObGNuWXhNUzF1TWtGQlFVRkJSM05pZUVVNFIyY3djMjFCRWhKRVpXRnNRMjl1YzNSeVlXbHVkSE13TFRVYUN3ang4aU1RQUJvRFMxSlhPRGh3MHRvQw&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "value_ratio": 0.735,
+      "value_grade": "",
+      "alt_dates": [],
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
+      "is_carryover": false
+    },
+    {
+      "origin": "ICN",
+      "destination": "/m/01p_ly",
+      "destination_name": "세부 시티",
+      "destination_country": "필리핀",
+      "depart_date": "2027-06-09",
+      "return_date": "2027-06-21",
+      "price": 244143,
+      "average_price": 473700,
+      "discount_percentage": 48,
+      "airline": "세부퍼시픽",
+      "duration": 0,
+      "stops": 0,
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTA2LTA5agcIARIDSUNOcg0IAhIJL20vMDFwX2x5GiQSCjIwMjctMDYtMjFqDQgCEgkvbS8wMXBfbHlyBwgBEgNJQ05AAUgBUgNLUldg4NwqenxDalJJVXpkQ1pqWnZjVWRDWDI5QlJVWXphMEZDUnkwdExTMHRMWE5sY25ZeE1TMXVNa0ZCUVVGQlIzTmllRVU0UjJjd2MyMUJFaEpFWldGc1EyOXVjM1J5WVdsdWRITXdMVGNhQ3dpdjh3NFFBQm9EUzFKWE9EaHc4bzhC&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "value_ratio": 0.977,
+      "value_grade": "",
+      "alt_dates": [],
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
+      "is_carryover": false
+    },
+    {
+      "origin": "ICN",
+      "destination": "/m/01b8jj",
+      "destination_name": "브리즈번",
+      "destination_country": "오스트레일리아",
+      "depart_date": "2027-05-20",
+      "return_date": "2027-05-29",
+      "price": 588900,
+      "average_price": 1048980,
+      "discount_percentage": 44,
+      "airline": "젯스타",
+      "duration": 0,
+      "stops": 0,
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTA1LTIwagcIARIDSUNOcg0IAhIJL20vMDFiOGpqGiQSCjIwMjctMDUtMjlqDQgCEgkvbS8wMWI4ampyBwgBEgNJQ05AAUgBUgNLUldg4NwqeoABQ2pSSVV6ZENaalp2Y1VkQ1gyOUJSVVl6YTBGQ1J5MHRMUzB0TFhObGNuWXhNUzF1TWtGQlFVRkJSM05pZUVVNFIyY3djMjFCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRFeEdnc0k1UGdqRUFBYUEwdFNWemc0Y0l2YkFnPT0&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "value_ratio": 0.736,
+      "value_grade": "",
+      "alt_dates": [],
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
+      "is_carryover": false
+    },
+    {
+      "origin": "ICN",
+      "destination": "/m/02nbh1",
+      "destination_name": "덴파사르",
+      "destination_country": "인도네시아",
+      "depart_date": "2027-06-21",
+      "return_date": "2027-07-04",
+      "price": 431856,
+      "average_price": 680851,
+      "discount_percentage": 37,
+      "airline": "스쿳항공",
+      "duration": 0,
+      "stops": 1,
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTA2LTIxagcIARIDSUNOcg0IAhIJL20vMDJuYmgxGiQSCjIwMjctMDctMDRqDQgCEgkvbS8wMm5iaDFyBwgBEgNJQ05AAUgBUgNLUldg4NwqeoABQ2pSSVV6ZENaalp2Y1VkQ1gyOUJSVVl6YTBGQ1J5MHRMUzB0TFhObGNuWXhNUzF1TWtGQlFVRkJSM05pZUVVNFIyY3djMjFCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRFNUdnc0k4SzBhRUFBYUEwdFNWemc0Y01QK0FRPT0&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "value_ratio": 1.028,
+      "value_grade": "",
+      "alt_dates": [],
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
+      "is_carryover": false
+    },
+    {
+      "origin": "ICN",
+      "destination": "/m/0chgzm",
+      "destination_name": "멜버른",
+      "destination_country": "오스트레일리아",
+      "depart_date": "2027-06-21",
+      "return_date": "2027-07-03",
+      "price": 666230,
+      "average_price": 1033963,
+      "discount_percentage": 36,
+      "airline": "스쿳항공",
+      "duration": 0,
+      "stops": 1,
+      "booking_link": "https://www.google.com/travel/flights?tfs=CCoQAhokEgoyMDI3LTA2LTIxagcIARIDSUNOcg0IAhIJL20vMGNoZ3ptGiQSCjIwMjctMDctMDNqDQgCEgkvbS8wY2hnem1yBwgBEgNJQ05AAUgBUgNLUldg4NwqeoABQ2pSSVV6ZENaalp2Y1VkQ1gyOUJSVVl6YTBGQ1J5MHRMUzB0TFhObGNuWXhNUzF1TWtGQlFVRkJSM05pZUVVNFIyY3djMjFCRWhORVpXRnNRMjl1YzNSeVlXbHVkSE13TFRJeUdnc0k5dFFvRUFBYUEwdFNWemc0Y05XSUF3PT0&curr=KRW&hl=ko&gl=KR&gsas=1",
+      "value_ratio": 0.833,
+      "value_grade": "",
+      "alt_dates": [],
+      "last_confirmed_at": "2026-12-11T18:37:23.544601+09:00",
       "is_carryover": false
     }
   ]
