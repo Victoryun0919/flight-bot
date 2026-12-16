@@ -1,0 +1,21 @@
+name: Diag CJJ (one-off)
+on:
+  push:
+    branches: [claude/laughing-volta-mc93fk]
+    paths: [.github/workflows/diag-cjj.yml]
+permissions:
+  contents: read
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q -r requirements.txt
+      - env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: python diag_cjj.py
