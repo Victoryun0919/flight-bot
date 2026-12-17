@@ -10,8 +10,10 @@ from selection import (
 )
 from valuation import normalize_name
 
-# Single source for the elapsed-time TTL; exactly 48 hours is still valid.
-CARRYOVER_TTL = timedelta(days=2)
+# Single source for the elapsed-time TTL; exactly 72 hours is still valid.
+# GitHub Actions starts the daily cron 7-13 hours late and by a different amount
+# each day, so a 48-hour TTL dropped candidates found two runs earlier by minutes.
+CARRYOVER_TTL = timedelta(days=3)
 
 
 def destination_key(flight):

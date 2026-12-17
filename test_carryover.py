@@ -40,11 +40,11 @@ class CarryoverTests(unittest.TestCase):
         state = {}
         refresh_carryover_pool(state, [flight()], NOW)
         stamp = state["carryover_pool"][0]["last_confirmed_at"]
-        for hours in (24, 48):
+        for hours in (24, 48, 72):
             old = refresh_carryover_pool(state, [], NOW + timedelta(hours=hours))
             self.assertEqual(len(old), 1)
             self.assertEqual(state["carryover_pool"][0]["last_confirmed_at"], stamp)
-        self.assertEqual(refresh_carryover_pool(state, [], NOW + timedelta(hours=48, seconds=1)), [])
+        self.assertEqual(refresh_carryover_pool(state, [], NOW + timedelta(hours=72, seconds=1)), [])
         self.assertEqual(state["carryover_pool"], [])
 
     def test_rediscovery_replaces_price_and_timestamp(self):
